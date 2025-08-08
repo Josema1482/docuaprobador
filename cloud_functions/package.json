@@ -1,0 +1,21 @@
+{
+  "name": "cloud_functions",
+  "description": "Cloud Functions for Firebase using ES Modules",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "firebase-admin": "^11.10.1",
+    "firebase-functions": "^4.4.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0"
+  },
+  "private": true
+}
